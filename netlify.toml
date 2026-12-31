@@ -1,0 +1,5 @@
+[build]
+  # pnpm is not on the PATH in every Netlify build environment, but Corepack is.
+  # The install is a quick no-op when dependencies are already in place.
+  command = "corepack pnpm install --frozen-lockfile && corepack pnpm build"
+  publish = "dist"
